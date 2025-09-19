@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem-vindo - Sistema de Gerenciamento de Tarefas</title>
+    <link rel="stylesheet" href="estiloGlobais.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .index-menu {
+            background: var(--surface, #2d3748);
+            padding: 2rem;
+            border-radius: 1rem;
+            max-width: 600px;
+            margin: 3rem auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+            text-align: center;
+        }
+        .index-menu h1 {
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+        }
+        .index-menu ul {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+        }
+        .index-menu li {
+            margin: 1rem 0;
+        }
+        .index-menu a {
+            display: inline-block;
+            padding: 0.75rem 2rem;
+            border-radius: 0.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            background: var(--primary, #48bb78);
+            color: var(--background, #1a202c);
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .index-menu a:hover {
+            background: var(--primary-hover, #38a169);
+            color: #fff;
+        }
+        .index-menu .desc {
+            color: var(--text-secondary, #a0aec0);
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+        .index-menu .file-link {
+            background: var(--secondary, #4299e1);
+            color: #fff;
+        }
+        .index-menu .file-link:hover {
+            background: var(--secondary-hover, #3182ce);
+        }
+    </style>
+</head>
+<body>
+    <div class="index-menu">
+        <h1>Sistema de Gerenciamento de Tarefas</h1>
+        <div class="desc">
+            Bem-vindo! Escolha uma das páginas do sistema para navegar ou testar.<br>
+            <strong>Dica:</strong> Use os botões abaixo para acessar cada funcionalidade.
+        </div>
+        <ul>
+            <li><a href="login.html" class="file-link">Login</a></li>
+            <li><a href="cadastro.html" class="file-link">Cadastro</a></li>
+            <li><a href="dashboard.html" class="file-link">Dashboard</a></li>
+            <li><a href="criar-tarefa.html" class="file-link">Criar Tarefa</a></li>
+            <li><a href="tarefa-criada.html" class="file-link">Tarefa Criada (Feedback)</a></li>
+            <li><a href="editar-tarefa.html" class="file-link">Editar Tarefa</a></li>
+            <li><a href="detalhes-tarefa.html" class="file-link">Detalhes da Tarefa</a></li>
+            <li><a href="confirmar-exclusao.html" class="file-link">Confirmar Exclusão</a></li>
+        </ul>
+        <footer class="site-footer">
+            <p>&copy; 2025 Projeto Acadêmico</p>
+        </footer>
+    </div>
+</body>
+</html>
